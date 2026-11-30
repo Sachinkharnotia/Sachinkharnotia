@@ -11,9 +11,9 @@
 ### 👨‍💻 About Me & My Work
 - 🏢 **Product & Operations Manager** at **Codaphics Private Limited**.
 - 📱 Android Development: Hands-on experience building Android apps with Java and XML, including UI customization and PHP/MySQL API integration.
-💼 Recent Projects: Delivered Pavitra Designers, an e-commerce platform, and a dedicated mentorship platform.
-⚙️ Workflow & Leadership: Experienced in creating PRDs and managing Agile/Scrum workflows using Jira, GitHub, Kanban, and Scrum boards.
-🎓 Education: B.Tech in Computer Science & Engineering from Kolkata.
+- 💼 Recent Projects: Delivered Pavitra Designers, an e-commerce platform, and a dedicated mentorship platform.
+- ⚙️ Workflow & Leadership: Experienced in creating PRDs and managing Agile/Scrum workflows using Jira, GitHub, Kanban, and Scrum boards.
+-🎓 Education: B.Tech in Computer Science & Engineering from Kolkata.
 
 ### 🛠️ Tech Stack & Tools 
 <div align="center">
