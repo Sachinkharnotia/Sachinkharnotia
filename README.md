@@ -2,6 +2,10 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Sachin%20Kharnotia&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Product%20%26%20Operations%20Manager%20%7C%20Software%20Project%20Lead&descAlignY=60&descSize=16" width="100%" />
 </div>
 
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2C5364&center=true&vCenter=true&width=700&lines=Product+%26+Operations+Manager;Software+Project+Lead;Agile+Project+Execution;Building+Web+%26+Mobile+Products" alt="Animated typing introduction" />
+</div>
+
 <h2 align="center">Product Leadership • Software Delivery • Operations</h2>
 
 <p align="center">
@@ -34,7 +38,8 @@
 - User journeys, functional specifications and acceptance criteria
 - Feature prioritisation, scope and change management
 - Team leadership, task delegation and milestone tracking
-- Agile delivery, Jira and Kanban
+- Agile methodology, Scrum fundamentals, sprint planning and Kanban
+- Jira-based task tracking and delivery coordination
 
 **Technical Product Delivery**
 - SDLC and development lifecycle oversight
