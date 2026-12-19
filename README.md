@@ -1,37 +1,66 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00d2ff,3a7bd5&height=200&section=header&text=Sachin%20Kharnotia&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Technical%20Product%20Manager&descAlignY=51&descAlign=62" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Sachin%20Kharnotia&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Product%20%26%20Operations%20Manager%20%7C%20Software%20Project%20Lead&descAlignY=60&descSize=16" width="100%" />
 </div>
 
+<h2 align="center">Product Leadership • Software Delivery • Operations</h2>
 
-  </a>
-</div>
+<p align="center">
+  I lead web and mobile product initiatives from requirements and planning through development oversight, functional testing, and delivery.
+</p>
 
-<br>
+## About Me
 
-### 👨‍💻 About Me & My Work
-- 🏢 **Product & Operations Manager** at **Codaphics Private Limited**.
-- 📱 Android Development: Hands-on experience building Android apps with Java and XML, including UI customization and PHP/MySQL API integration.
-- 💼 Recent Projects: Delivered Pavitra Designers, an e-commerce platform, and a dedicated mentorship platform.
-- ⚙️ Workflow & Leadership: Experienced in creating PRDs and managing Agile/Scrum workflows using Jira, GitHub, Kanban, and Scrum boards.
--🎓 Education: B.Tech in Computer Science & Engineering from Kolkata.
+- **Product & Operations Manager** at **Codaphics Pvt. Ltd.** (December 2025 – Present).
+- Lead end-to-end execution of web and mobile software projects, translating business needs into clear product requirements and delivery plans.
+- Form project teams, allocate responsibilities, guide developers, review milestones, and coordinate stakeholders.
+- Work across product discovery, PRDs/BRDs, user flows, feature prioritisation, acceptance criteria, QA/UAT, and release readiness.
+- Coordinate a development team of approximately 10 members across project execution.
+- Pursuing a **B.Tech in Computer Science & Engineering** at St. Thomas' College of Engineering & Technology, Kolkata (MAKAUT).
 
-### 🛠️ Tech Stack & Tools 
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=androidstudio,java,php,mysql,git,github,jira,figma,postman,aws&perline=10" />
-  </a>
-</div>
+## Product Portfolio
 
-<br>
+| Project | Domain | Role / Focus |
+|---|---|---|
+| **Pavitra B2B** | Wholesale e-commerce marketplace | Product lead; supplier-retailer workflows, catalog, orders, payments, communication, testing and Play Console release preparation |
+| **Student–Tutor Marketplace** | EdTech / digital marketplace | Product requirements for onboarding, verification, discovery, booking, payments and communication |
+| **Phool Basket** | Multi-module delivery platform | Product planning across customer, seller, admin and delivery workflows |
+| **Perfume E-Commerce** | Online retail | Product scope for authentication, catalog, cart, checkout and order management |
 
-<br>
+## Core Skills
 
-### 📬 Let's Connect
-<div align="left">
-  <a href="mailto:kharnotia907@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/sachinkharnotia">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</div>
+**Product & Project Management**
+- Product discovery and definition
+- Requirements gathering and documentation (PRDs/BRDs)
+- User journeys, functional specifications and acceptance criteria
+- Feature prioritisation, scope and change management
+- Team leadership, task delegation and milestone tracking
+- Agile delivery, Jira and Kanban
+
+**Technical Product Delivery**
+- SDLC and development lifecycle oversight
+- Functional QA, UAT, defect triage and release readiness
+- Android Studio project review and APK/AAB build workflows
+- Google Play Console testing and release preparation
+- REST API concepts and frontend / backend / database workflows
+- SQL and database concepts
+
+**Tools**
+- Jira • Git • GitHub • Android Studio • Google Play Console • Figma (basic)
+
+## Experience
+
+**Codaphics Pvt. Ltd.**
+- **Product & Operations Manager** — December 2025 – Present
+- **Project Management Intern** — May 2025 – June 2025
+
+## Connect
+
+<p>
+  <a href="mailto:kharnotia907@gmail.com">Email</a> ·
+  <a href="https://linkedin.com/in/sachinkharnotia">LinkedIn</a> ·
+  <a href="https://github.com/Sachinkharnotia">GitHub</a>
+</p>
+
+---
+
+<p align="center"><i>Building better products through clear requirements, strong teams, and disciplined execution.</i></p>
