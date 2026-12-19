@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Sachin%20Kharnotia&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Product%20%26%20Operations%20Manager%20%7C%20Software%20Project%20Lead&descAlignY=60&descSize=16" width="100%" />
+  <img src="assets/profile-header.svg" width="100%" alt="Sachin Kharnotia — Product and Operations Manager" />
 </div>
 
 <div align="center">
